@@ -16,9 +16,7 @@ Full-stack web system for **Assignment 4: RFI Workflow with Layer-Wise Progress 
 
 ---
 
-postgresql://neondb_owner:npg_ywhCI6JpY0KL@ep-dry-lab-bdmbub96-pooler.c-8.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
 
-postgresql://neondb_owner:npg_ywhCI6JpY0KL@ep-dry-lab-bdmbub96.c-8.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
 
 ## One-Command Quick Start
 
